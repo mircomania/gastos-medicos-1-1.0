@@ -45,8 +45,8 @@ const FaqPage = () => {
     return (
         <main>
             <TitleSEO
-                title="GMM | FAQ"
-                description="Encuentra respuestas claras y rápidas a las dudas más comunes sobre el seguro de Gastos Medicos Mayores 2025."
+                title="GMM | Preguntas frecuentes"
+                description="Resuelve tus dudas sobre el seguro de gastos médicos mayores, sus coberturas y cómo solicitar una cotización."
                 canonical="https://gastosmedicosmayores.com.mx/faq"
             />
 
@@ -58,7 +58,7 @@ const FaqPage = () => {
                 <div className="fade-in">
                     <header className={styles.sectionTitulo}>
                         <h1 className="bold-text">PREGUNTAS FRECUENTES</h1>
-                        <h2 className="light-text">Gastos Medicos Mayores</h2>
+                        <h2 className="light-text">Gastos Médicos Mayores</h2>
                     </header>
 
                     {/* PREGUNTAS */}
